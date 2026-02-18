@@ -1,0 +1,204 @@
+<!doctype html>
+<!-- Landing page para Domaxivar - HTML5 puro -->
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Domaxivar — Descubre Tiendas Cerca</title>
+  <meta name="description" content="Domaxivar muestra automáticamente las tiendas más cercanas a tu ubicación." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand"><img src="assets/logo.png" alt="Domaxivar logo" class="logo" /><span>Domaxivar</span></div>
+      <nav class="nav">
+        <a href="#crear">Crear Tienda</a>
+        <a href="#productos">Productos</a>
+        <a href="#mapa">Mapa</a>
+        
+        <a href="https://wa.me/593962542536" target="_blank" rel="noopener">Contacto</a>
+      </nav>
+      <a class="btn ghost" href="base.apk" download>Descargar</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Descubre Tiendas Cerca de Ti en Segundos</h1>
+          <p class="lead">Domaxivar muestra automáticamente las tiendas más cercanas a tu ubicación.</p>
+          <div class="hero-ctas">
+            <a class="btn primary glow" href="base.apk" download>Descargar App</a>
+            <a class="btn outline" href="#crear">Crear Mi Tienda Gratis</a>
+          </div>
+        </div>
+          <div class="hero-visual" aria-hidden="true">
+          <!-- Visual simple representando la app -->
+          <div class="phone-mock">
+            <div class="screen">
+              <div class="map-snapshot" id="map-snapshot">
+                <!-- Marcadores añadidos vía JS para demo -->
+                <!-- Aquí va la imagen principal de la app (domaxivar.jpeg) -->
+                <img class="phone-img" src="assets/domaxivar.jpeg" alt="Vista de la app Domaxivar" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREAR TIENDA -->
+    <section class="panel" id="crear">
+      <div class="container reveal">
+        <h2>Crear tu Tienda Digital</h2>
+        <p>Al registrarte podrás crear tu tienda digital dentro de la app para que clientes cercanos te encuentren fácilmente.</p>
+        <!-- Newspaper-style grid: image + contenido -->
+        <div class="news-grid">
+          <article class="news-item">
+            <div class="news-media">
+              <img src="assets/domaxivar1.jpeg" alt="Registro en Domaxivar" />
+            </div>
+            <div class="news-content">
+              <h3>Registro sencillo</h3>
+              <p>Rápido proceso de registro para empezar a crear tu tienda digital en minutos.</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-media">
+              <img src="assets/domaxivar2.jpeg" alt="Inicio de sesión" />
+            </div>
+            <div class="news-content">
+              <h3>Inicio de sesión seguro</h3>
+              <p>Autenticación y control de accesos para proteger tu tienda y datos.</p>
+            </div>
+          </article>
+        </div>
+
+        <ul class="features">
+          <li>
+            <strong>Información de contacto:</strong> Añade dirección, teléfono y redes.
+          </li>
+          <li>
+            <strong>Gestión de datos:</strong> Controla horarios, disponibilidad y descripción.
+          </li>
+          <li>
+            <strong>Panel administrativo:</strong> Administra pedidos, estadísticas y la apariencia de tu tienda.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="panel alt" id="productos">
+      <div class="container reveal">
+        <h2>Productos</h2>
+        <p>Cada tienda puede agregar hasta 25 productos por defecto, con opción de ampliar espacio mediante planes.</p>
+
+        <div class="news-grid">
+          <article class="news-item">
+            <div class="news-media">
+              <img src="assets/domaxivar3.jpeg" alt="Interior de la tienda" />
+            </div>
+            <div class="news-content">
+              <h3>Vitrina visual</h3>
+              <p>Muestra tus productos con imágenes 16:9 para una presentación clara y atractiva.</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-media">
+              <div class="card">
+                <h3>Agregar</h3>
+                <p>Formulario intuitivo para subir nombre, precio, foto y descripción.</p>
+              </div>
+            </div>
+            <div class="news-content">
+              <h3>Editar & Eliminar</h3>
+              <p>Administra fácilmente el catálogo con herramientas de edición y eliminación seguras.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="muted">Base de datos dinámica para mantener inventario y búsquedas rápidas.</p>
+      </div>
+    </section>
+
+    <!-- MAPA -->
+    <section class="panel" id="mapa">
+      <div class="container reveal">
+        <h2>Mapa Interactivo</h2>
+        <p>Las tiendas pueden mostrarse en un mapa interactivo dentro de la app para aumentar la visibilidad local.</p>
+
+        <div class="news-grid">
+          <article class="news-item full">
+            <div class="news-media">
+              <div id="mock-map" class="mock-map" aria-label="Mapa de tiendas">
+                <div id="real-map" class="real-map" aria-hidden="false"></div>
+                <img src="assets/domaxivar4.jpeg" alt="Mapa de tiendas" class="map-bg" />
+              </div>
+            </div>
+            <div class="news-content">
+              <h3>Visibilidad Local</h3>
+              <p>Muestra tu tienda en el mapa para que clientes cercanos puedan encontrarte al instante.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SISTEMA -->
+    <section class="panel alt" id="sistema">
+      <div class="container reveal">
+        <img src="assets/domaxivar2.jpeg" alt="Inicio de sesión Domaxivar" class="section-img right" />
+        <h2>Sistema Seguro y Dinámico</h2>
+        <p>Domaxivar incluye registro de usuarios, base de datos escalable, panel de administración y un sistema dinámico para gestionar tiendas y productos.</p>
+        <ul class="system-list">
+          <li><strong>Registro:</strong> Inicio de sesión y autenticación segura.</li>
+          <li><strong>Base de datos:</strong> Modelos para tiendas, productos y usuarios.</li>
+          <li><strong>Administración:</strong> Roles, permisos y métricas en tiempo real.</li>
+          <li><strong>Sistema dinámico:</strong> APIs para buscar, filtrar y mostrar tiendas por proximidad.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta" id="cta">
+      <div class="container">
+        <h2>Empieza Hoy y Lleva Tu Negocio al Mundo Digital</h2>
+        <a class="btn primary big glow" href="base.apk" download>Descargar Domaxivar</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECCIÓN DE CONTACTO -->
+  <section class="panel contact" id="contacto">
+    <div class="container reveal">
+      <h2>Contacto</h2>
+      <p>Si tienes dudas o necesitas soporte sobre la app, contáctanos directamente por WhatsApp o por teléfono.</p>
+      <div class="contact-row">
+        <div class="contact-item">
+          <h3>WhatsApp directo</h3>
+          <!-- Nota: para funcionamiento óptimo usar número en formato internacional (sin +). -->
+          <a class="btn whatsapp" href="https://wa.me/593962542536?text=Hola%20tengo%20una%20consulta%20sobre%20Domaxivar" target="_blank" rel="noopener">Abrir chat: +593 962542536</a>
+        </div>
+        <div class="contact-item">
+          <h3>Teléfono</h3>
+          <a class="contact-link" href="tel:+593962542536">+593 962542536</a>
+          <p class="muted">Disponible también para llamadas y mensajes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Domaxivar — Todos los derechos reservados.</div>
+      <div class="contact">Contacto: hola@domaxivar.app</div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
